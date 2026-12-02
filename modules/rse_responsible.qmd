@@ -36,8 +36,8 @@ The slides are in German and still under development.
 
 - [Session 1: Responsible RSE](rse_responsible/piloting/up_2026/session1-folien-responsible-rse.pdf)
 - [Session 2: RSE Annotations](rse_responsible/piloting/up_2026/session2-folien-rse-annotations.pdf)
-- [Session 3: Testing (stub)](rse_responsible/piloting/up_2026/session3-folien-testing.pdf)
-- [Session 4: Generated Research Software](rse_responsible/piloting/up_2026/session4-folien-generated-research-software.pdf)
+- [Session 3: Generated Research Software](rse_responsible/piloting/up_2026/session3-folien-generated-research-software.pdf)
+- [Session 4: Testing (stub)](rse_responsible/piloting/up_2026/session4-folien-testing.pdf)
 - [Session 5: Green Coding](rse_responsible/piloting/up_2026/session5-folien-green-coding.pdf)
 
 ### Sources & Implementations:
